@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Émulis</title>
+
+<meta name="description" content="Émulis crée des outils pour apprendre mieux, à commencer par Je gère le CEB.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,800&family=Archivo:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a calm, serious company page, deliberately short and easy to extend
+   IDEA émulation: points that pull each other upward, like students and like neurons
+   PICTURE a field of linked nodes rising from left to right, one red path climbing through it
+   COLOUR white ground, black ink, signal red accent, one grey
+   TYPE Archivo wide 800 for display + Archivo for text
+   LAYOUT laptop: name and line on the left, network across the right; phone: name, network, text */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e0e0e);--ink:light-dark(#111111,#f2f2f2);--grey:light-dark(#6b6b6b,#9a9a9a);--line:light-dark(#e3e3e3,#2a2a2a);--red:#e4002b;--node:light-dark(#c9c9c9,#3a3a3a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+img{max-width:100%;height:auto;display:block}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 Archivo,system-ui,sans-serif;margin:0;overflow-x:clip}
+a{color:inherit}
+.band{padding-block:clamp(36px,5vw,80px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+nav{border-top:6px solid var(--ink);padding:18px max(5vw,16px)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.logo{font:800 22px Archivo,sans-serif;font-stretch:112%;text-decoration:none;letter-spacing:-.02em}
+.logo i{font-style:normal;color:var(--red)}
+nav .links{display:flex;gap:24px;font-size:15px}nav .links a{text-decoration:none}nav .links a:hover{color:var(--red)}
+.hero{padding-top:clamp(28px,4vw,56px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:40px;align-items:center}
+h1{font:800 clamp(64px,10vw,140px)/.95 Archivo,sans-serif;font-stretch:112%;letter-spacing:-.03em;margin:0}
+.hero p{font-size:clamp(19px,1.8vw,23px);line-height:1.45;margin:24px 0 0;max-width:24em}
+.hero p span{color:var(--grey)}
+.fig{position:relative;min-height:clamp(300px,34vw,440px)}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+h2{font:800 clamp(28px,3.4vw,40px)/1.05 Archivo,sans-serif;font-stretch:112%;letter-spacing:-.02em;margin:0}
+.rule{border-top:2px solid var(--ink)}
+.cols{display:grid;grid-template-columns:minmax(0,280px) minmax(0,1fr);gap:40px}
+.proj{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 24px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--line)}
+.proj h3{font:600 22px Archivo,sans-serif;margin:0}
+.proj p{margin:0;color:var(--grey);grid-column:1}
+.proj .st{font-size:14px;font-weight:600;white-space:nowrap}
+.proj .st.on{color:var(--red)}
+.proj a.go{grid-column:1;font-weight:600;text-decoration:none;margin-top:6px}.proj a.go:hover{color:var(--red)}
+.name{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
+.name h3{font:600 19px Archivo,sans-serif;margin:0 0 6px}.name p{margin:0;color:var(--grey)}
+.name .k{font:800 15px Archivo,sans-serif;font-stretch:112%;color:var(--red);margin-bottom:10px;display:block}
+footer{font-size:14px;color:var(--grey)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:20px}
+@media(max-width:820px){.hero .wrap,.cols{grid-template-columns:minmax(0,1fr)}.cols{gap:20px}}
+@media(max-width:600px){.name{grid-template-columns:minmax(0,1fr)}nav .links{gap:16px}}
+</style>
+
+</head>
+<body>
+<nav><div class="wrap"><a class="logo" href="#top">Émulis<i>.</i></a>
+<div class="links"><a href="#projets">Projets</a><a href="#nom">Le nom</a></div></div></nav>
+
+<header class="band hero" id="top"><div class="wrap">
+<div>
+<h1>Émulis</h1>
+<p>Des outils pour apprendre mieux. <span>Clairs, à jour, et pensés pour donner envie de progresser.</span></p>
+</div>
+<div class="fig" id="fig" aria-label="Un réseau de points reliés qui monte de gauche à droite"></div>
+</div></header>
+
+<section class="band" id="projets"><div class="wrap cols rule" style="padding-top:28px">
+<h2>Projets</h2>
+<div>
+<div class="proj" style="padding-top:0">
+<h3>Je gère le CEB</h3><span class="st on">Disponible</span>
+<p>16 fiches de maths pour préparer le CEB du nouveau programme, avec exercices corrigés et examen blanc.</p>
+<a class="go" href="https://milobourguignon111-create.github.io/je-gere-le-ceb/">Découvrir le pack →</a>
+</div>
+<div class="proj">
+<h3>Prochains projets</h3><span class="st">En préparation</span>
+<p>D'autres outils d'apprentissage sont en cours de développement.</p>
+</div>
+</div>
+</div></section>
+
+<section class="band" id="nom"><div class="wrap cols rule" style="padding-top:28px">
+<h2>Le nom</h2>
+<div class="name">
+<div><span class="k">Émulation</span><h3>À l'école</h3><p>L'envie de progresser au contact des autres, de se tirer vers le haut. C'est ce que nos outils cherchent à créer.</p></div>
+<div><span class="k">Émulation</span><h3>En science</h3><p>Reproduire le fonctionnement d'un système pour mieux le comprendre. Une façon de voir l'apprentissage comme quelque chose qui se construit.</p></div>
+</div>
+</div></section>
+
+<footer class="band" style="padding-block:0 32px"><div class="wrap">
+<span><b style="color:var(--ink)">Émulis</b> · Belgique</span><span>© 2026 Émulis</span>
+</div></footer>
+
+<script>
+{
+const box = document.getElementById("fig");
+let seed = 7;
+const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+const draw = () => {
+  seed = 7;
+  const W = box.clientWidth, H = box.clientHeight, m = 14;
+  const cols = Math.max(7, Math.round(W / 46)), rows = 6, pts = [];
+  for (let c = 0; c < cols; c++) for (let r = 0; r < rows; r++) {
+    const t = c / (cols - 1);
+    const x = m + t * (W - 2 * m) + (rnd() - .5) * 14;
+    const y = m + (r + .5) / rows * (H - 2 * m) + (rnd() - .5) * 20;
+    pts.push({x, y, c, r});
+  }
+  let lines = "";
+  for (const p of pts) for (const q of pts)
+    if (q.c === p.c + 1 && Math.abs(q.r - p.r) <= 1 && rnd() < .55)
+      lines += `<line x1="${p.x}" y1="${p.y}" x2="${q.x}" y2="${q.y}" stroke="var(--node)" stroke-width="1"/>`;
+  const path = [];
+  for (let c = 0; c < cols; c++) {
+    const r = Math.max(0, Math.round((rows - 1) * (1 - c / (cols - 1)) + (c % 3 === 1 ? .6 : 0)));
+    path.push(pts[c * rows + Math.min(rows - 1, r)]);
+  }
+  const d = path.map((p, i) => (i ? "L" : "M") + p.x.toFixed(1) + "," + p.y.toFixed(1)).join(" ");
+  const dots = pts.map(p => `<circle cx="${p.x}" cy="${p.y}" r="3" fill="var(--node)"/>`).join("");
+  const red = path.map((p, i) => `<circle cx="${p.x}" cy="${p.y}" r="${i === path.length - 1 ? 9 : 5}" fill="var(--red)"/>`).join("");
+  box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" aria-hidden="true">${lines}${dots}<path d="${d}" fill="none" stroke="var(--red)" stroke-width="3" stroke-linejoin="round"/>${red}</svg>`;
+};
+const ro = new ResizeObserver(draw);
+ro.observe(box);
+}
+</script>
+
+</body>
+</html>
